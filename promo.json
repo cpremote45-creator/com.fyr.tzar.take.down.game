@@ -22,6 +22,13 @@
       "rewardedVideoURL": "https://files.catbox.moe/57k2jn.mp4"
     },
     {
+      "name": "Pizza Delivery Sim OL",
+      "packageName": "com.delivery.pidzaa.rydx",
+      "targetAsin": "B0GJ3BDYQ5",
+      "storeUrl": "https://www.amazon.com/Pizza-Delivery-Simulator-Food-Bike/dp/B0GJ3BDYQ5",
+      "rewardedVideoURL": "https://files.catbox.moe/x6mgat.mp4"
+    },
+    {
       "name": "Slayer Game Argon",
       "packageName": "com.school.item.vehicle.factory.argon",
       "targetAsin": "B0GMXW4Q97",
