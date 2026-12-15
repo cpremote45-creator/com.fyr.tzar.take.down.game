@@ -15,6 +15,13 @@
       "rewardedVideoURL": "https://files.catbox.moe/57k2jn.mp4"
     },
     {
+      "name": "Midnight Car Racing OL",
+      "packageName": "com.car.racing.midnight.dts",
+      "targetAsin": "B0GX34M692",
+      "storeUrl": "https://www.amazon.com/Miami-Midnight-Car-Racing-Simulator/dp/B0GX34M692",
+      "rewardedVideoURL": "https://files.catbox.moe/57k2jn.mp4"
+    },
+    {
       "name": "Slayer Game Argon",
       "packageName": "com.school.item.vehicle.factory.argon",
       "targetAsin": "B0GMXW4Q97",
